@@ -6,14 +6,16 @@
 
 游戏可以离线玩，进度保存在本机。
 
-## [下载游戏和查看更新记录](https://github.com/zgameleslie1102/BBNest-Releases/releases)
+## 下载《贝贝窝》v1.1.0
 
-在最新版本的 **Assets** 中，选择与你的电脑匹配的 ZIP 压缩包。如果页面还没有版本，说明首个公开下载包尚未发布。
-
-| 电脑 | 文件名包含 | 启动方式 |
+| 下载 | 电脑 | 启动方式 |
 | --- | --- | --- |
-| Windows 10（1703 及以上）或 Windows 11，x64 | `Windows-x64` | 完整解压后打开「贝贝窝.exe」 |
-| macOS 11 及以上，Apple 芯片或 Intel | `Mac-Universal` | 用系统自带的归档实用工具解压，将「贝贝窝.app」拖到「应用程序」后打开 |
+| **[Windows x64 · 1.82 MB](https://github.com/zgameleslie1102/BBNest-Releases/releases/download/v1.1.0/BBNest-v1.1.0-Windows-x64.zip)** | Windows 10（1703 及以上）或 Windows 11，x64 | 完整解压后打开「贝贝窝.exe」 |
+| **[Mac 通用版 · 3.67 MB](https://github.com/zgameleslie1102/BBNest-Releases/releases/download/v1.1.0/BBNest-v1.1.0-Mac-Universal.zip)** | macOS 11 及以上，Apple 芯片或 Intel | 用系统自带的归档实用工具解压，将「贝贝窝.app」拖到「应用程序」后打开 |
+
+[最新版本与启动说明](https://github.com/zgameleslie1102/BBNest-Releases/releases/latest) · [v1.1.0 校验值](https://github.com/zgameleslie1102/BBNest-Releases/releases/download/v1.1.0/SHA256SUMS.txt) · [历次更新](https://github.com/zgameleslie1102/BBNest-Releases/releases)
+
+Windows 版未做发布者签名。Mac 版使用本地签名，未经 Apple 公证。Mac 上收起菜单后向屏幕顶部拖动木台可能卡住，建议暂时将小窝放在屏幕中下部。
 
 GitHub 自动生成的 `Source code` 压缩包不含游戏程序。
 
