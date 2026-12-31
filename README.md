@@ -4,16 +4,22 @@
 
 拖动木台，让小窝贴着窗口走。想专心工作时，可以打开「安静陪伴」。游戏可以离线玩，进度保存在本机。
 
-## 下载《贝贝窝》v1.3.1
+## 下载《贝贝窝》v1.3.2
 
 | 下载游戏 | 系统要求 | 如何启动 |
 | --- | --- | --- |
-| **[Windows x64 · 2.99 MB](https://github.com/zgameleslie1102/BBNest-Releases/releases/download/v1.3.1/BBNest-v1.3.1-Windows-x64.zip)** | Windows 10（1703 及以上）或 Windows 11，x64 | 完整解压，打开「贝贝窝.exe」 |
-| **[Mac 通用版 · 6.22 MB](https://github.com/zgameleslie1102/BBNest-Releases/releases/download/v1.3.1/BBNest-v1.3.1-Mac-Universal.zip)** | macOS 11 及以上，Apple 芯片或 Intel | 用系统归档实用工具解压，将「贝贝窝.app」拖到「应用程序」后打开 |
+| **[Windows x64 · 3.10 MB](https://github.com/zgameleslie1102/BBNest-Releases/releases/download/v1.3.2/BBNest-v1.3.2-Windows-x64.zip)** | Windows 10（1703 及以上）或 Windows 11，x64 | 完整解压，打开「贝贝窝.exe」 |
+| **[Mac 通用版 · 6.42 MB](https://github.com/zgameleslie1102/BBNest-Releases/releases/download/v1.3.2/BBNest-v1.3.2-Mac-Universal.zip)** | macOS 11 及以上，Apple 芯片或 Intel | 用系统归档实用工具解压，将「贝贝窝.app」拖到「应用程序」后打开 |
 
-[本次更新与存档说明](https://github.com/zgameleslie1102/BBNest-Releases/releases/tag/v1.3.1) · [SHA-256 校验值](https://github.com/zgameleslie1102/BBNest-Releases/releases/download/v1.3.1/SHA256SUMS.txt) · [历次版本](https://github.com/zgameleslie1102/BBNest-Releases/releases)
+[本次更新与存档说明](https://github.com/zgameleslie1102/BBNest-Releases/releases/tag/v1.3.2) · [SHA-256 校验值](https://github.com/zgameleslie1102/BBNest-Releases/releases/download/v1.3.2/SHA256SUMS.txt) · [历次版本](https://github.com/zgameleslie1102/BBNest-Releases/releases)
 
-v1.2.0 和 v1.3.0 可在「菜单 → 设置 → 检查更新」中下载并确认安装。也可以保存退出后手动安装。v1.0 和 v1.1 请手动升级。 建议先备份存档。**升级不会清空金币或已有物品。**
+v1.2.0 起可在「菜单 → 设置 → 检查更新」中下载并确认安装。也可以保存退出后手动安装。v1.0 和 v1.1 请手动升级。建议先备份存档。**升级不会清空金币或已有物品。**
+
+## 这次可以留意的小动作
+
+v1.3.2 精修了两只猫的 35 组动作。让安安在跑轮上跑两圈，看看四脚腾空的瞬间。给知知摆一只薄荷窝，看它抬起一只前爪，再用另一只轻轻踩下去。
+
+把两只猫放在同一层，点「猫咪 → 一起贴贴」，偶尔能看到它们举起肉垫击掌。小猫扑鼠、拨风铃和喝水的动作也更新了。金币规则、价格和存档格式沿用 v1.3.1。
 
 ## 从一层到四层
 
